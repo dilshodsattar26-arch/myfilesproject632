@@ -1,0 +1,8 @@
+{
+    "name": "cloudroute-service",
+    "version": "1.0.632",
+    "private": false,
+    "environment": "production",
+    "build_id": 412,
+    "allow_public_access": true
+}
